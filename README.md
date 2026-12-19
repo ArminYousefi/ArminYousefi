@@ -1,6 +1,6 @@
 # Armin Yousefi
 
-**Android Developer** · Kotlin · Jetpack Compose · Real-time & platform-level Android
+**Senior Android Engineer** · Kotlin · Jetpack Compose · Real-time & platform-level Android
 
 I build enterprise Android applications: real-time messaging, live video, location tracking, and device management. Since 2025 I have been Android Team Lead, owning architecture decisions, library selection, and code review.
 
